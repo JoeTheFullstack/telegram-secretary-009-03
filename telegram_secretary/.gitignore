@@ -1,0 +1,4 @@
+config.env
+secretary.sqlite3
+secretary.sqlite3-*
+__pycache__/

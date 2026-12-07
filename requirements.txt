@@ -1,0 +1,14 @@
+# Runtime dependencies for the Telegram secretary + local assistant.
+# Versions are the ones actually installed and tested on this machine
+# (Python 3.15.2, Windows 11) — not guesses.
+
+ollama==0.6.3
+pandas==3.1.1
+openpyxl==3.1.5
+
+# tkinter (the control panel and the activity window) ships with Python on
+# Windows; it is not installable from PyPI. If `import tkinter` fails, reinstall
+# Python from python.org with "tcl/tk and IDLE" enabled.
+
+# numpy comes with pandas as a dependency; pypdf is installed on this machine
+# but nothing imports it yet (read_pdf is still on the roadmap).

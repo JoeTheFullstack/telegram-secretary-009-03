@@ -1,0 +1,35 @@
+# --- secrets -------------------------------------------------------------
+# config.env holds the bot token: it stays local. The example file is the
+# committed template.
+telegram_secretary/config.env
+
+# --- runtime data (created by the program, never committed) --------------
+telegram_secretary/secretary.sqlite3
+telegram_secretary/secretary.sqlite3-*
+telegram_secretary/memory.json
+telegram_secretary/panel_bot.log
+assistant_sandbox/assistant_session.json
+logs/
+backups/
+
+# --- python --------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# --- editors / OS --------------------------------------------------------
+~$*
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- archives ------------------------------------------------------------
+*.zip
+*.ttf
+*.TTF

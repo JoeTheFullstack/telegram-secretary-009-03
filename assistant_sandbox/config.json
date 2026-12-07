@@ -1,0 +1,51 @@
+{
+  "active": "hermes",
+  "roles": {
+    "assistant": "hermes",
+    "translator": "fast"
+  },
+  "models": {
+    "hermes": {
+      "name": "hermes-gpu8k:latest",
+      "num_ctx": 8192,
+      "keep_alive": "5m",
+      "temperature": 0,
+      "think": null,
+      "description": "Small 1.5B Q4 model; fastest reliable tool caller here."
+    },
+    "qwen35": {
+      "name": "qwen35-2b-gpu20:latest",
+      "num_ctx": 4096,
+      "keep_alive": "5m",
+      "temperature": 0,
+      "think": false,
+      "description": "2B Q8 vision (2.9 GB). On a 2 GB GPU it partially offloads to CPU and can fail to load (503). Use hermes for reliability.",
+      "risky": true
+    },
+    "fast": {
+      "name": "qwen2.5:1.5b",
+      "num_ctx": 4096,
+      "keep_alive": "5m",
+      "temperature": 0,
+      "think": null,
+      "description": "Fallback used by the translator role."
+    },
+    "qwen35-nothink": {
+      "name": "qwen35-nothink:latest",
+      "num_ctx": 4096,
+      "keep_alive": "10m",
+      "temperature": 0,
+      "think": false,
+      "description": "Qwen3.5 2B, no thinking; ~25x faster than default. Best quality here.",
+      "risky": true
+    },
+    "q35-gpu20": {
+      "name": "q35-ng20:latest",
+      "num_ctx": 4096,
+      "keep_alive": "10m",
+      "temperature": 0,
+      "think": false,
+      "description": "Qwen3.5 2B, best GPU split measured (62% GPU), no thinking."
+    }
+  }
+}
